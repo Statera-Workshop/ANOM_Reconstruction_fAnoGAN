@@ -1,0 +1,17 @@
+{
+ "name": "unsb_f_anogan",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9901,
+ "chance": 0.5,
+ "first10_loss": 0.33526,
+ "last10_loss": 0.08963,
+ "gpu_h": 0.013,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:39",
+ "notes": "f-AnoGAN (Schlegl et al. 2019): WGAN-GP (DCGAN 64 px, lambda 10, 5 critic steps) on normal crops, then an izi_f encoder (||x - G(E(x))||^2 + 1.0 x critic-feature residual); score = the same. Logged loss = encoder loss (GAN losses logged separately); 7433 normal train crops, test 6699 (4848 anomalous); 1 steps; seed 777"
+}
